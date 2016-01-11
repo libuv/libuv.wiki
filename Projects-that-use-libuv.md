@@ -4,7 +4,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
-* [io.js](https://github.com/iojs/io.js): A friendly fork of Node.js
 * [Julia](http://julialang.org/) runtime
 * [Kestrel] (https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
