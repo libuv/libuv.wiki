@@ -4,8 +4,8 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
-* [Julia](http://julialang.org/) runtime
-* [Kestrel] (https://github.com/aspnet/KestrelHttpServer) web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
+* [Julia](http://julialang.org/): runtime
+* [Kestrel] (https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
@@ -15,16 +15,17 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
 * [phastlight](https://github.com/phastlight/phastlight): Command line tool and web server written in PHP 5.3+ inspired by Node.js
-* [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2) runtime
+* [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2): runtime
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
-* [Urbit](http://urbit.org) runtime
-* [nodeuv](https://github.com/nodeuv) An organization with several c++ wrappers for libs which are used in node.js.
-* [luaw](https://github.com/raksoras/luaw) Lua web server backed by libuv
-* [Haywire](https://github.com/kellabyte/Haywire) Asynchronous HTTP server
-* [H2O](https://github.com/h2o/h2o) An optimized HTTP server with support for HTTP/1.x and HTTP/2
-* [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver) A minimalistic DNS caching resolver
-* [Suave](http://suave.io/) A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
+* [Urbit](http://urbit.org): runtime
+* [nodeuv](https://github.com/nodeuv): An organization with several c++ wrappers for libs which are used in node.js.
+* [luaw](https://github.com/raksoras/luaw): Lua web server backed by libuv
+* [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server
+* [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
+* [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
+* [Suave](http://suave.io/): A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
+* [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager
