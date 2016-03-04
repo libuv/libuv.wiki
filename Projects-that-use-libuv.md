@@ -25,6 +25,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
 * [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
 * [Suave](http://suave.io/): A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
+* [Trevi](https://github.com/Yoseob/Trevi): A powerful Swift Web Application Server Framework Project
 * [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
 
 ### Other
