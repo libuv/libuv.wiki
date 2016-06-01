@@ -14,6 +14,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
+* [pixie](https://github.com/pixie-lang/pixie): clojure-inspired lisp with a tracing JIT
 * [phastlight](https://github.com/phastlight/phastlight): Command line tool and web server written in PHP 5.3+ inspired by Node.js
 * [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2): runtime
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
