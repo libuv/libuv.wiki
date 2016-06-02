@@ -28,6 +28,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Suave](http://suave.io/): A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
 * [Trevi](https://github.com/Yoseob/Trevi): A powerful Swift Web Application Server Framework Project
 * [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
+* [uvloop](https://github.com/MagicStack/uvloop): Ultra fast implementation of python's asyncio event loop on top of libuv
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager
