@@ -55,6 +55,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [uvw](https://github.com/skypjack/uvw) - Header-only, event based, tiny and easy to use C++ wrapper for libuv.
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
+   * [uvloop](https://github.com/MagicStack/uvloop) - Ultra fast asyncio event loop.
 * C#
    * [LibuvSharp](http://github.com/txdv/LibuvSharp)
 * Perl 5
