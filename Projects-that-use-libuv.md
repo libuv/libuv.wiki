@@ -10,6 +10,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
+* [mediasoup](http://mediasoup.org): Powerful WebRTC SFU for Node.js
 * [Neovim](http://neovim.org/): A major refactor of Vim.
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
