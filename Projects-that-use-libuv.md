@@ -8,6 +8,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Kestrel] (https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
+* [Luvit](http://luvit.io): Node.JS for the Lua Inventor
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
 * [mediasoup](http://mediasoup.org): Powerful WebRTC SFU for Node.js
@@ -47,7 +48,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [rbuv](https://github.com/rbuv/rbuv)
    * [mruby-uv](https://github.com/mattn/mruby-uv): mruby binding
 * Lua
-   * [Luvit](http://luvit.io)
    * [luv](https://github.com/creationix/luv)
    * [lev](https://github.com/connectFree/lev)
    * [lluv](https://github.com/moteus/lua-lluv)
