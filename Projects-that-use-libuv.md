@@ -5,7 +5,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [Julia](http://julialang.org/): runtime
-* [Kestrel] (https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [aspnetvnext](http://github.com/aspnet))
+* [Kestrel] (https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [Luvit](http://luvit.io): Node.JS for the Lua Inventor
