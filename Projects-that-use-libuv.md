@@ -4,10 +4,15 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
+* [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
+* [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server
 * [Julia](http://julialang.org/): runtime
 * [Kestrel] (https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
-* [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
+* [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
+* [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
+* [libuv_message_framing](https://github.com/litesync/libuv_message_framing) Message-based communication for libuv
+* [luaw](https://github.com/raksoras/luaw): Lua web server backed by libuv
 * [Luvit](http://luvit.io): Node.JS for the Lua Inventor
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
@@ -16,21 +21,17 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
-* [pixie](https://github.com/pixie-lang/pixie): clojure-inspired lisp with a tracing JIT
+* [nodeuv](https://github.com/nodeuv): An organization with several c++ wrappers for libs which are used in node.js.
 * [phastlight](https://github.com/phastlight/phastlight): Command line tool and web server written in PHP 5.3+ inspired by Node.js
+* [pixie](https://github.com/pixie-lang/pixie): clojure-inspired lisp with a tracing JIT
 * [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2): runtime
 * [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
-* [Urbit](http://urbit.org): runtime
-* [nodeuv](https://github.com/nodeuv): An organization with several c++ wrappers for libs which are used in node.js.
-* [luaw](https://github.com/raksoras/luaw): Lua web server backed by libuv
-* [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server
-* [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
-* [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
 * [Suave](http://suave.io/): A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
 * [Trevi](https://github.com/Yoseob/Trevi): A powerful Swift Web Application Server Framework Project
-* [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
+* [Urbit](http://urbit.org): runtime
 * [uvloop](https://github.com/MagicStack/uvloop): Ultra fast implementation of python's asyncio event loop on top of libuv
+* [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
 
 ### Other
 * [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager
