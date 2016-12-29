@@ -9,6 +9,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Julia](http://julialang.org/): runtime
 * [Kestrel] (https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
 * [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
+* [Lever](http://leverlanguage.com): runtime, libuv at the 0.9.0 release
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libuv_message_framing](https://github.com/litesync/libuv_message_framing) Message-based communication for libuv
