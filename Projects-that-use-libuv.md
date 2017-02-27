@@ -60,6 +60,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [Pyuv](https://github.com/saghul/pyuv)
    * [uvloop](https://github.com/MagicStack/uvloop) - Ultra fast asyncio event loop.
 * C#
+   * [NetUV](http://github.com/StormHub/NetUV)
    * [LibuvSharp](http://github.com/txdv/LibuvSharp)
 * Perl 5
    * [UV](https://metacpan.org/pod/UV)
