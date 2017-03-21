@@ -12,6 +12,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Lever](http://leverlanguage.com): runtime, libuv at the 0.9.0 release
 * [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
+* [libstorj](https://github.com/Storj/libstorj): Library for interacting with Storj network
 * [libuv_message_framing](https://github.com/litesync/libuv_message_framing) Message-based communication for libuv
 * [luaw](https://github.com/raksoras/luaw): Lua web server backed by libuv
 * [Luvit](http://luvit.io): Node.JS for the Lua Inventor
