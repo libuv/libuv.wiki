@@ -18,6 +18,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Luvit](http://luvit.io): Node.JS for the Lua Inventor
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
+* [Mysocks](https://github.com/zhou0/mysocks): a cross-platform [Shadowsocks](https://shadowsocks.org) client
 * [mediasoup](http://mediasoup.org): Powerful WebRTC SFU for Node.js
 * [Neovim](http://neovim.org/): A major refactor of Vim.
 * [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
