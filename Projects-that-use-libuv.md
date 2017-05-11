@@ -58,7 +58,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * C++11
    * [uvpp](https://github.com/larroy/uvpp) - Not complete, exposes very few aspects of `libuv`
 * C++14
-   * [uvw](https://github.com/skypjack/uvw) - Header-only, event based, tiny and easy to use *libuv* wrapper in modern C++..
+   * [uvw](https://github.com/skypjack/uvw) - Header-only, event based, tiny and easy to use *libuv* wrapper in modern C++.
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
    * [uvloop](https://github.com/MagicStack/uvloop) - Ultra fast asyncio event loop.
