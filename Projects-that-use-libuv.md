@@ -70,7 +70,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Perl 6
    * [MoarVM](https://github.com/MoarVM/MoarVM) [uses](http://6guts.wordpress.com/2013/05/31/moarvm-a-virtual-machine-for-nqp-and-rakudo/) libuv
 * PHP
-   * [php-uv](https://github.com/chobie/php-uv)
+   * [php-uv](https://github.com/bwoebi/php-uv)
 * Go
    * [go-uv](https://github.com/mattn/go-uv)
 * OCaml
