@@ -1,4 +1,3 @@
 ## Resources
-* [API documentation](http://docs.libuv.org)
-* [An introduction to libuv](http://nikhilm.github.com/uvbook/)
+* [Documentation](http://docs.libuv.org)
 * [Projects that use libuv](wiki/Projects-that-use-libuv)
