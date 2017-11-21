@@ -26,4 +26,8 @@ make
 make check
 ```
 
+If you got ` fatal error: AclAPI.h: No such file or directory` etc.. change the header name to lowercase one because it's case sensitive on Linux
+
 The `make check` command will fail to execute(unless wine is installed), but it will generate the test/run-tests.exe file which can be dropped into a windows machine(or virtual machine) to run the tests
+
+You may need `LDFLAGS+= -luv -lws2_32 -lmswsock -ladvapi32 -liphlpapi -lpsapi -luserenv` to let the linkage of libuv to your program successful
