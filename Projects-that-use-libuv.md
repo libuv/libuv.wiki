@@ -38,7 +38,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
 
 ### Other
-* [biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager
+* <del>[biicode](https://www.biicode.com/lasote/lasote/libuv/v1.x): C/C++ dependency manager </del>
 * [libtuv](https://github.com/Samsung/libtuv): libuv fork for IoT and embedded systems
 * [libuv-cmake](https://github.com/tamaskenez/libuv-cmake): Fork to build libuv and tests with CMake
 * [libuv CMake](https://github.com/jen20/libuv-cmake): A CMake build for libuv
