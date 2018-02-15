@@ -6,6 +6,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
 * [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server
+* [HashLink](https://github.com/HaxeFoundation/hashlink): Haxe run-time with libuv support included.
 * [Julia](http://julialang.org/): runtime
 * [Kestrel](https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
 * [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
