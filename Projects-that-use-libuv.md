@@ -4,6 +4,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
+* [DPS-For-IoT](https://github.com/intel/dps-for-iot/wiki): Fully distributed publish/subscribe protocol.
 * [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
 * [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server
 * [HashLink](https://github.com/HaxeFoundation/hashlink): Haxe run-time with libuv support included.
