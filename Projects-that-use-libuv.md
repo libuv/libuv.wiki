@@ -42,8 +42,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 
 ### Other
 * [libtuv](https://github.com/Samsung/libtuv): libuv fork for IoT and embedded systems
-* [libuv-cmake](https://github.com/tamaskenez/libuv-cmake): Fork to build libuv and tests with CMake
-* [libuv CMake](https://github.com/jen20/libuv-cmake): A CMake build for libuv
 
 ### Bindings
 * [Ring](http://ring-lang.net)
