@@ -1,7 +1,6 @@
 Feel free to clobber this page and/or add projects. But please make it better in the process.
 
 ### Apps / VM
-* [avatar.js](https://avatar-js.java.net/): Node APIs for Java
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [DPS-For-IoT](https://github.com/intel/dps-for-iot/wiki): Fully distributed publish/subscribe protocol.
@@ -13,7 +12,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Kestrel](https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
 * [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
 * [Lever](http://leverlanguage.com): runtime, libuv at the 0.9.0 release
-* [libAttachSQL](http://libattachsql.org/): A lightweight C connector for MySQL servers
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libstorj](https://github.com/Storj/libstorj): Library for interacting with Storj network
 * [libuv_message_framing](https://github.com/litesync/libuv_message_framing) Message-based communication for libuv
@@ -24,7 +22,6 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Mysocks](https://github.com/zhou0/mysocks): a cross-platform [Shadowsocks](https://shadowsocks.org) client
 * [mediasoup](http://mediasoup.org): Powerful WebRTC SFU for Node.js
 * [Neovim](http://neovim.org/): A major refactor of Vim.
-* [Node.app](http://nodeapp.org): Node.js-compatible interface for JavaScriptCore/iOS
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
 * [nodeuv](https://github.com/nodeuv): An organization with several c++ wrappers for libs which are used in node.js.
