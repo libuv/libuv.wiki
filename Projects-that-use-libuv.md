@@ -26,6 +26,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
 * [nodeuv](https://github.com/nodeuv): An organization with several c++ wrappers for libs which are used in node.js.
 * [phastlight](https://github.com/phastlight/phastlight): Command line tool and web server written in PHP 5.3+ inspired by Node.js
+* [pilight](https://www.pilight.org/): home automation ("domotica")
 * [pixie](https://github.com/pixie-lang/pixie): clojure-inspired lisp with a tracing JIT
 * [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2): runtime
 * [racer](https://libraries.io/rubygems/racer): Ruby web server written as an C extension
