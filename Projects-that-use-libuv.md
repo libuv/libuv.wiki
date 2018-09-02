@@ -4,11 +4,11 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [DPS-For-IoT](https://github.com/intel/dps-for-iot/wiki): Fully distributed publish/subscribe protocol.
-* [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2
-* [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server
 * [HashLink](https://github.com/HaxeFoundation/hashlink): Haxe run-time with libuv support included.
+* [Haywire](https://github.com/kellabyte/Haywire): Asynchronous HTTP server.
+* [H2O](https://github.com/h2o/h2o): An optimized HTTP server with support for HTTP/1.x and HTTP/2.
 * [Igropyr](https://github.com/guenchi/Igropyr): a async Scheme http server base on libuv.
-* [Julia](http://julialang.org/): runtime
+* [Julia](http://julialang.org/): Scientific computing programming language
 * [Kestrel](https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
 * [Knot DNS Resolver](https://www.knot-resolver.cz/): A minimalistic DNS caching resolver
 * [Lever](http://leverlanguage.com): runtime, libuv at the 0.9.0 release
