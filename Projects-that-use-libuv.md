@@ -10,7 +10,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Igropyr](https://github.com/guenchi/Igropyr): a async Scheme http server base on libuv.
 * [Julia](http://julialang.org/): runtime
 * [Kestrel](https://github.com/aspnet/KestrelHttpServer): web server (C# + libuv + [ASP.NET Core](http://github.com/aspnet))
-* [Knot DNS Resolver](https://gitlab.labs.nic.cz/knot/resolver): A minimalistic DNS caching resolver
+* [Knot DNS Resolver](https://www.knot-resolver.cz/): A minimalistic DNS caching resolver
 * [Lever](http://leverlanguage.com): runtime, libuv at the 0.9.0 release
 * [libnode](https://github.com/plenluno/libnode): C++ implementation of Node.js
 * [libstorj](https://github.com/Storj/libstorj): Library for interacting with Storj network
@@ -28,7 +28,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [phastlight](https://github.com/phastlight/phastlight): Command line tool and web server written in PHP 5.3+ inspired by Node.js
 * [pixie](https://github.com/pixie-lang/pixie): clojure-inspired lisp with a tracing JIT
 * [potion](https://github.com/perl11/potion)/[p2](https://github.com/perl11/p2): runtime
-* [racer](https://github.com/charliesome/racer): Ruby web server written as an C extension
+* [racer](https://libraries.io/rubygems/racer): Ruby web server written as an C extension
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Suave](http://suave.io/): A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
 * [Trevi](https://github.com/Yoseob/Trevi): A powerful Swift Web Application Server Framework Project
