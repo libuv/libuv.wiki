@@ -61,6 +61,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
    * [uvloop](https://github.com/MagicStack/uvloop) - Ultra fast asyncio event loop.
+   * [gevent](http://www.gevent.org) - Coroutine-based concurrency library for Python
 * C#
    * [NetUV](http://github.com/StormHub/NetUV)
    * [LibuvSharp](http://github.com/txdv/LibuvSharp)
