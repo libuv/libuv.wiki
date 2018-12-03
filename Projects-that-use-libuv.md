@@ -32,6 +32,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [racer](https://libraries.io/rubygems/racer): Ruby web server written as an C extension
 * [spider-gazelle](https://github.com/cotag/spider-gazelle): Ruby web server using libuv bindings
 * [Suave](http://suave.io/): A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition
+* [Swish](https://github.com/becls/swish/): Concurrency engine with Erlang-like concepts. Includes a web server.
 * [Trevi](https://github.com/Yoseob/Trevi): A powerful Swift Web Application Server Framework Project
 * [Urbit](http://urbit.org): runtime
 * [uv_callback](https://github.com/litesync/uv_callback) libuv thread communication
