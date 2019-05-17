@@ -92,3 +92,5 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [cl-async](https://github.com/orthecreedence/cl-async) Common Lisp async abstraction on top of cl-libuv
 * [Céu](http://www.ceu-lang.org)
    * [Céu-libuv](https://github.com/fsantanna/ceu-libuv)
+* Delphi
+   * [node.pas](https://github.com/vovach777/node.pas) NodeJS-like ecosystem
