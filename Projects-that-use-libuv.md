@@ -83,6 +83,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [uv-dylan](https://github.com/waywardmonkeys/uv-dylan)
 * R
    * [httpuv](https://github.com/rstudio/httpuv): HTTP and WebSocket server library for R
+   * [fs](https://fs.r-lib.org/): Cross-platform file system operations
 * Java
    * [libuv-java](https://java.net/projects/avatar-js/sources/libuv-java/show): Java bindings
 * Nim
