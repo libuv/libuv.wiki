@@ -59,7 +59,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [lluv](https://github.com/moteus/lua-lluv)
 * C++11
    * [uvpp](https://github.com/larroy/uvpp) - Not complete, exposes very few aspects of `libuv`
-* C++14
+* C++17
    * [uvw](https://github.com/skypjack/uvw) - Header-only, event based, tiny and easy to use *libuv* wrapper in modern C++.
 * Python
    * [Pyuv](https://github.com/saghul/pyuv)
