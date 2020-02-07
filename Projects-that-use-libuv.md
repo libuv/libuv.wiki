@@ -19,7 +19,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [luaw](https://github.com/raksoras/luaw): Lua web server backed by libuv
 * [Luvit](http://luvit.io): Node.JS for the Lua Inventor
 * [mo](https://github.com/wehu/mo): Scheme (guile) + libuv runtime
-* [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Perl 6](http://perl6.org)
+* [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Raku](http://raku.org)
 * [Mysocks](https://github.com/zhou0/mysocks): a cross-platform [Shadowsocks](https://shadowsocks.org) client
 * [mediasoup](http://mediasoup.org): Powerful WebRTC SFU for Node.js
 * [Neovim](http://neovim.org/): A major refactor of Vim.
