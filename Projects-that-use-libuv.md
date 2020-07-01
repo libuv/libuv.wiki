@@ -78,6 +78,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Go
    * [go-uv](https://github.com/mattn/go-uv)
 * OCaml
+   * [luv](https://github.com/aantron/luv)
    * [uwt](https://github.com/fdopen/uwt)
 * ooc
    * [ooc-uv](https://github.com/nddrylliog/ooc-uv)
