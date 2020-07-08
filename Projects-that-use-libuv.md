@@ -1,7 +1,7 @@
 Feel free to clobber this page and/or add projects. But please make it better in the process.
 
 ### Apps / VM
-* [BIND 9][https://bind.isc.org/]: DNS software system including an authoritative server, a recursive resolver and related utilities.
+* [BIND 9](https://bind.isc.org/): DNS software system including an authoritative server, a recursive resolver and related utilities.
 * [cjdns](https://github.com/cjdelisle/cjdns): Encrypted self-configuring network/VPN routing engine
 * [clearskies_core](https://github.com/larroy/clearskies_core): Clearskies file synchronization program. (C++11)
 * [CMake](https://cmake.org) open-source, cross-platform family of tools designed to build, test and package software
