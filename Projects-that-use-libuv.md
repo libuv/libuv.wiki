@@ -72,7 +72,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
    * [LibuvSharp](http://github.com/txdv/LibuvSharp)
 * Perl 5
    * [UV](https://metacpan.org/pod/UV)
-* Perl 6
+* [Raku](https://raku.org/)
    * [MoarVM](https://github.com/MoarVM/MoarVM) [uses](http://6guts.wordpress.com/2013/05/31/moarvm-a-virtual-machine-for-nqp-and-rakudo/) libuv
 * PHP
    * [php-uv](https://github.com/bwoebi/php-uv)
