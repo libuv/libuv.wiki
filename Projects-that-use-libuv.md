@@ -24,7 +24,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [MoarVM](https://github.com/MoarVM/MoarVM): a VM for [Rakudo](http://rakudo.org/) [Raku](http://raku.org)
 * [Mysocks](https://github.com/zhou0/mysocks): a cross-platform [Shadowsocks](https://shadowsocks.org) client
 * [mediasoup](http://mediasoup.org): Powerful WebRTC SFU for Node.js
-* [Neovim](http://neovim.org/): A major refactor of Vim.
+* [Neovim](https://neovim.io/): A major refactor of Vim.
 * [node9](https://github.com/jvburnes/node9): A portable, hybrid, distributed OS based on Inferno, LuaJIT and Libuv
 * [node.js](http://www.nodejs.org/): Javascript (using Google's V8) + libuv
 * [node.native](https://github.com/d5/node.native): node.js-like API for C++11
