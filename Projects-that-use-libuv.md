@@ -41,7 +41,7 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * [Urbit](http://urbit.org): runtime
 * [uv_callback](https://github.com/litesync/uv_callback) libuv thread communication
 * [uvloop](https://github.com/MagicStack/uvloop): Ultra fast implementation of python's asyncio event loop on top of libuv
-* [Wren](https://github.com/munificent/wren): For io, process, scheduler and timer modules
+* [Wren CLI](https://github.com/wren-lang/wren-cli): For io, process, scheduler and timer modules
 
 ### Other
 * [libtuv](https://github.com/Samsung/libtuv): libuv fork for IoT and embedded systems
