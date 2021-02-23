@@ -100,4 +100,4 @@ Feel free to clobber this page and/or add projects. But please make it better in
 * Delphi
    * [node.pas](https://github.com/vovach777/node.pas) NodeJS-like ecosystem
 * Haskell
-   * [Project Z](https://github.com/haskell-Z/Z)
+   * [Z.Haskell](https://z.haskell.world)
